@@ -1,0 +1,187 @@
+🎯 NEOSEARCH v9.0 - QUICK START GUIDE
+=====================================
+
+This is a complete OSINT (Open Source Intelligence) tool for username reconnaissance.
+
+📋 WHAT IT DOES
+================
+
+✅ Searches 40+ social media & online platforms for your target username
+✅ Downloads profile pictures (avatars)
+✅ Detects your location from your IP address  
+✅ Generates name variants and finds similar accounts nearby
+✅ Searches phone number databases
+✅ Creates beautiful HTML & JSON reports
+
+🚀 HOW TO USE
+==============
+
+STEP 1: Run the tool
+   Open PowerShell and type:
+   
+   python pegasus.py
+
+STEP 2: Choose what you want
+   The tool will ask a series of yes/no questions:
+   
+   ❓ Scan username? → Always say 1 (yes)
+   ❓ Deep Telegram lookup? → Say 1 to get more info (optional: need Bot Token)
+   ❓ Search by name & location? → Say 1 to find nearby accounts
+   ❓ Phone number lookup? → Say 1 to search by phone
+   ❓ View avatars? → Say 1 to open downloaded pictures
+   ❓ Open HTML report? → Say 1 to view results in browser
+
+STEP 3: Check your results
+   All files are saved in: reports/ folder
+   
+   📄 JSON file: Complete data (for analysis)
+   🌐 HTML file: Pretty report (for viewing)
+   🖼️ Avatars: Downloaded profile pictures
+
+📝 EXAMPLE WALK-THROUGH
+=======================
+
+> python pegasus.py
+
+[Banner displays]
+
+Enter target username: johndoe
+
+[Scanning 40 platforms...]
+[Found 12 accounts]
+
+Telegram deep lookup? (1=yes, 0=no): 1
+Bot Token (optional): [press Enter to skip]
+
+Name & location search? (1=yes, 0=no): 1
+Name: john
+✓ Location detected: Tashkent, Uzbekistan
+Use auto-detected location? (1=yes, 0=other): 1
+[Searching 60 name variants...]
+✓ Found 8 similar accounts
+
+Phone lookup? (1=yes, 0=no): 1
+Phone: +998901234567
+✓ Phone normalized
+Found on platforms: WhatsApp, Telegram, Instagram
+
+View avatars? (1=yes, 0=no): 1
+[Opens Explorer with 12 downloaded pictures]
+
+Open HTML report? (1=yes, 0=no): 1
+[Opens browser with beautiful report]
+
+Open reports folder? (1=yes, 0=no): 1
+[Opens folder with all files]
+
+🎉 Mission Complete!
+
+📂 FILE LOCATIONS
+==================
+
+After scanning "johndoe":
+
+reports/
+├── johndoe_20251129_120530.json     ← Data export
+├── johndoe_20251129_120530.html     ← Visual report
+└── avatars/
+    ├── johndoe_Instagram.jpg
+    ├── johndoe_Twitter.jpg
+    ├── johndoe_Discord.png
+    └── ... (more pictures)
+
+💡 TIPS & TRICKS
+================
+
+✓ Use real usernames for better results
+✓ HTML reports can be shared with others
+✓ Avatar folder opens in Explorer for easy viewing
+✓ JSON files contain all details for analysis
+✓ Scan multiple people and compare results
+✓ Name search finds related accounts (alternate names)
+✓ Phone lookup links accounts to phone numbers
+
+⚙️ WHAT GETS SCANNED
+====================
+
+Social Media:
+  Instagram, Twitter, TikTok, Facebook, Snapchat, Threads, Bluesky, Mastodon
+
+Professional:
+  LinkedIn, GitHub, GitLab
+
+Video/Content:
+  YouTube, Twitch, Medium, Dev.to, SoundCloud, Flickr, Vimeo
+
+Community:
+  Reddit, Discord, Telegram
+
+Gaming:
+  Steam, Roblox
+
+Q&A Sites:
+  Quora, HackerRank, AskFM
+
+Other:
+  Pinterest, Replit
+
+🔒 PRIVACY REMINDERS
+====================
+
+⚠️ This tool is for:
+  ✅ Personal security research
+  ✅ Account verification
+  ✅ Your own profile checking
+  ✅ Educational purposes
+
+❌ NOT for:
+  ❌ Harassment or stalking
+  ❌ Unauthorized profiling
+  ❌ Any illegal activities
+
+🆘 TROUBLESHOOTING
+===================
+
+Q: "Could not open avatars" message appears
+A: The pictures are still saved in reports/avatars/
+   Open the folder manually to view them.
+
+Q: Script takes too long
+A: Some platforms are slow or blocking requests.
+   This is normal. Wait for it to finish.
+
+Q: Location detection fails
+A: Just type your city name when prompted.
+   Tool works without auto-detection.
+
+Q: No accounts found
+A: Username might not exist on those platforms.
+   Try a different username or check spelling.
+
+Q: HTML report didn't open
+A: It's saved in reports/ folder.
+   Open it manually with your browser.
+
+📞 KEYBOARD SHORTCUTS
+====================
+
+During prompts:
+  Type "1" or "yes" → Accept/Yes
+  Type "0" or "no"  → Decline/No
+  Press Enter       → Skip/Default
+  Ctrl+C            → Stop the tool
+
+🎓 WHAT YOU'LL LEARN
+====================
+
+This tool shows real-world programming of:
+  • Multi-threaded networking
+  • Web scraping & HTML parsing
+  • Concurrent data processing
+  • API integration
+  • Data structure formatting
+  • Cross-platform compatibility
+
+Made with ❤️ for OSINT researchers & security professionals.
+
+Questions? Check the full README.md file!
